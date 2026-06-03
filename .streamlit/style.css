@@ -1,0 +1,30 @@
+/* Main background */
+.stApp {
+    background-color: #0F172A;
+}
+
+/* Metric Cards */
+[data-testid="metric-container"] {
+    background: #1E293B;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 18px;
+    padding: 18px;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #111827;
+}
+
+/* Buttons */
+.stButton button {
+    border-radius: 12px;
+    background: #7C3AED;
+    color: white;
+    border: none;
+}
+
+/* Dataframes */
+[data-testid="stDataFrame"] {
+    border-radius: 15px;
+}
