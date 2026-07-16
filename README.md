@@ -53,29 +53,6 @@ Whether you're a student, working professional, or simply someone who wants bett
 
 ---
 
-# 🖼 Preview
-
-> *(Add screenshots here)*
-
-Example:
-
-```
-assets/
- ├── dashboard.png
- ├── analytics.png
- ├── reports.png
-```
-
-Then
-
-```md
-![Dashboard](assets/dashboard.png)
-
-![Analytics](assets/analytics.png)
-```
-
----
-
 # 🛠 Tech Stack
 
 ### Frontend
@@ -128,19 +105,14 @@ streamlit run app.py
 
 # 📂 Project Structure
 
-```
+```text
 FinSight/
 
 │── app.py
-
 │── requirements.txt
-
 │── assets/
-
 │── data/
-
 │── utils/
-
 │── README.md
 ```
 
