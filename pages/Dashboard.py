@@ -18,6 +18,40 @@ df = pd.read_sql_query(
 
 conn.close()
 
+# Convert date column to datetime
+df["date"] = pd.to_datetime(df["date"])
+
+# Create month column
+df["month"] = df["date"].dt.strftime("%B %Y")
+
+# Available months
+# Convert date column
+df["date"] = pd.to_datetime(df["date"])
+
+# Month display (e.g. "June 2026")
+df["month"] = df["date"].dt.strftime("%B %Y")
+
+# Sort months using actual dates (newest first)
+month_df = (
+    df[["date", "month"]]
+    .drop_duplicates()
+    .sort_values("date", ascending=False)
+)
+
+months = month_df["month"].unique().tolist()
+
+# Select the latest available month automatically
+selected_month = st.selectbox(
+    "📅 Select Month",
+    months,
+    index=0
+)
+
+# Filter data
+df = df[df["month"] == selected_month]
+
+# Filter data
+df = df[df["month"] == selected_month]
 if df.empty:
     st.warning("No expenses added yet.")
     st.stop()
